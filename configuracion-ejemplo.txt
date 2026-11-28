@@ -1,0 +1,9 @@
+# Ejemplo del archivo .env (configuración). El instalador lo crea solo; este archivo es solo de referencia.
+PUERTO=3000
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_USER=pokedex_app
+DB_PASSWORD=cambia_esta_clave
+DB_NAME=pokedex
+# Integrantes del equipo separados por comas (aparecen en la página "Acerca")
+EQUIPO=Nombre Apellido, Nombre Apellido, Nombre Apellido, Nombre Apellido

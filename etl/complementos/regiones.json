@@ -1,0 +1,13 @@
+{
+  "_nota": "Nombres de las regiones en español. El archivo region_names.csv de la fuente no trae traducción al español, así que se completan aquí a mano.",
+  "kanto": "Kanto",
+  "johto": "Johto",
+  "hoenn": "Hoenn",
+  "sinnoh": "Sinnoh",
+  "unova": "Teselia",
+  "kalos": "Kalos",
+  "alola": "Alola",
+  "galar": "Galar",
+  "hisui": "Hisui",
+  "paldea": "Paldea"
+}

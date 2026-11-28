@@ -1,0 +1,7 @@
+node_modules/
+.env
+instalacion.log
+verificacion.log
+public/media/
+datos/generado/multimedia_fallidos.txt
+evidencias/

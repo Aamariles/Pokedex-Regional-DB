@@ -1,0 +1,20 @@
+{
+  "name": "pokedex-nacional",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pokédex Nacional: base de datos MySQL normalizada (FNBC) y página web móvil. Proyecto de Bases de Datos.",
+  "main": "src/servidor.js",
+  "scripts": {
+    "start": "node src/servidor.js",
+    "instalar": "node etl/instalar.js",
+    "datos": "node etl/1_generar_datos.js",
+    "multimedia": "node etl/3_descargar_multimedia.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mysql2": "^3.11.0"
+  }
+}

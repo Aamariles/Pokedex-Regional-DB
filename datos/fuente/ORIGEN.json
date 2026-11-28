@@ -1,0 +1,23 @@
+{
+  "_nota": "De dónde salen los datos del proyecto. Son archivos estáticos descargados de repositorios públicos de GitHub: NO se consume ninguna API, ni para cargar la base ni cuando la página funciona.",
+  "datos": {
+    "repositorio": "https://github.com/PokeAPI/pokeapi",
+    "carpeta": "data/v2/csv",
+    "commit": "8a92bfa7dab2f12b84b5d151562f9857c133ff30",
+    "descripcion": "Archivos CSV con especies, formas, tipos, ataques, Pokédex regionales y nombres en varios idiomas (continuación del proyecto veekun)."
+  },
+  "sprites": {
+    "repositorio": "https://github.com/PokeAPI/sprites",
+    "commit": "1b3b7c0a538dd2226ae08d0d2f8955125075bbd4",
+    "descripcion": "Imágenes PNG (ilustración oficial normal y variocolor)."
+  },
+  "voces": {
+    "repositorio": "https://github.com/PokeAPI/cries",
+    "commit": "b3a9044bb839b5e3152aaa536c7b463a0fcf0140",
+    "descripcion": "Gritos en formato OGG (versión actual y versión clásica)."
+  },
+  "servidores_de_archivos": [
+    "https://raw.githubusercontent.com/{dueño}/{repo}/{commit}/{ruta}",
+    "https://cdn.jsdelivr.net/gh/{dueño}/{repo}@{commit}/{ruta}"
+  ]
+}

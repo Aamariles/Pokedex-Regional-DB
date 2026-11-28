@@ -1,0 +1,23 @@
+{
+  "_nota": "Nombres en español de los métodos de evolución. La fuente (evolution_trigger_prose.csv) solo los trae en inglés, francés y alemán: son traducción propia, descriptiva, no el texto oficial de los juegos. La clave es el identificador de la fuente (evolution_trigger_id).",
+  "metodos": {
+    "1": "Subir de nivel",
+    "2": "Intercambio",
+    "3": "Usar un objeto",
+    "4": "Muda (hueco libre en el equipo)",
+    "5": "Girar con un dulce equipado",
+    "6": "Entrenar en la Torre de la Oscuridad",
+    "7": "Entrenar en la Torre del Agua",
+    "8": "Asestar tres golpes críticos en un combate",
+    "9": "Ir a un lugar concreto tras recibir daño",
+    "10": "Subir de nivel en combate",
+    "11": "Usar un movimiento en estilo rápido",
+    "12": "Usar un movimiento en estilo fuerte",
+    "13": "Recibir daño por retroceso",
+    "14": "Usar un movimiento concreto",
+    "15": "Derrotar a tres Bisharp con el distintivo de líder",
+    "16": "Reunir 999 monedas de Gimmighoul",
+    "17": "Dar 400 caramelos de Meltan en Pokémon GO",
+    "18": "Otro método"
+  }
+}

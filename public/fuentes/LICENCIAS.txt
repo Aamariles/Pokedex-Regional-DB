@@ -1,0 +1,9 @@
+Tipografías incluidas en esta carpeta (recortadas a los caracteres que usa la página)
+
+inter-400.woff, inter-600.woff, inter-700.woff
+  Inter, de Rasmus Andersson y The Inter Project Authors.
+  Licencia: SIL Open Font License 1.1  https://openfontlicense.org
+
+pixel.woff
+  GNU Unifont, de Roman Czyborra, Paul Hardy y colaboradores.  https://unifoundry.com/unifont/
+  Licencia: GNU GPL v2 o posterior con la excepción para tipografías incrustadas, y SIL Open Font License 1.1.
