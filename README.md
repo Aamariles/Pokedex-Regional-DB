@@ -45,6 +45,16 @@ Se necesita **MySQL Server 8.0.31 o superior** encendido y **Node.js 18 o superi
 Con el computador y el celular en la **misma red Wi-Fi**, la ventana de `iniciar.bat` muestra una dirección como `http://192.168.1.20:3000`. Ábrela en el navegador del celular. La primera vez, Windows pregunta si permite a Node.js recibir conexiones: hay que aceptar en redes privadas.
 
 
+## Probarla sin instalar nada (GitHub Codespaces)
+
+Si no tienes MySQL ni Node.js, puedes ejecutar la Pokédex completa desde el navegador con GitHub Codespaces. Solo necesitas una cuenta de GitHub, que es gratuita.
+
+1. En la página de este repositorio, pulsa el botón verde **Code**, abre la pestaña **Codespaces** y elige **Create codespace on main**.
+2. Espera. La primera vez tarda varios minutos, porque se prepara MySQL, se instala la base de datos y se descargan las imágenes y voces. El avance se ve en la ventana de creación.
+3. Al terminar, la página se abre sola en una pestaña del navegador. Si no se abre, entra a la pestaña **Puertos** (abajo, en el editor) y pulsa el ícono del globo que está junto al puerto **3000**.
+
+Cada persona crea su propio Codespace con su propia base de datos, así que lo que hagas en la página no afecta a nadie más. El uso se descuenta de la cuota gratuita de tu cuenta de GitHub; cuando termines, puedes detener o eliminar el Codespace desde github.com/codespaces.
+
 ## Los scripts SQL (carpeta `sql/`)
 
 Para crear la base a mano en MySQL Workbench, ejecuta los tres primeros en orden:

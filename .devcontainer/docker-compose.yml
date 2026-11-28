@@ -1,0 +1,32 @@
+# Entorno de GitHub Codespaces para la Pokédex: un contenedor con Node.js y otro con MySQL 8.
+# El contenedor "app" comparte la red de "db", así que MySQL queda en 127.0.0.1:3306, igual que
+# en un computador con MySQL instalado. Por eso el proyecto no necesita ningún cambio.
+services:
+  app:
+    image: mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm
+    volumes:
+      - ../..:/workspaces:cached
+    command: sleep infinity
+    network_mode: service:db
+    depends_on:
+      - db
+    environment:
+      # Con estas variables el instalador no hace preguntas
+      MYSQL_HOST: 127.0.0.1
+      MYSQL_PORT: "3306"
+      MYSQL_USER: root
+      MYSQL_PASSWORD: pokedex-codespace
+      # Integrantes del equipo: aparecen en la página "Acerca" (se separan con comas)
+      EQUIPO: "Andres Eduardo Amariles Vasquez, Saleth Juliana Torrado Forero, Freud David Niño Viafara, Daniel Felipe Agudelo Pérez"
+
+  db:
+    image: mysql:8.0
+    restart: unless-stopped
+    volumes:
+      - mysql-data:/var/lib/mysql
+    environment:
+      # Contraseña de uso interno: esta base solo existe dentro de cada Codespace
+      MYSQL_ROOT_PASSWORD: pokedex-codespace
+
+volumes:
+  mysql-data:
