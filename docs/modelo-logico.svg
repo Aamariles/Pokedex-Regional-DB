@@ -1,0 +1,392 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1676" height="1259" viewBox="0 0 1676 1259">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="40" font-family="'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" fill="#1b2430">Modelo lógico · Pokédex Nacional</text>
+<text x="24" y="66" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#5b6676">Tablas con sus atributos, claves primarias (PK) y foráneas (FK); las relaciones N:M ya son tablas intermedias. Sin tipos de dato del motor.</text>
+<g font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1b2430"><rect x="1012" y="16" width="640" height="46" rx="6" fill="#f8fafc" stroke="#8c97a6"/><text x="1024" y="34"><tspan font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-weight="700" fill="#b45309">PK</tspan> clave primaria   <tspan font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-weight="700" fill="#1f4f99">FK</tspan> clave foránea   <tspan font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-weight="700" fill="#7e22ce">UK</tspan> clave única   <tspan font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-weight="700" fill="#7e22ce">UK*</tspan> parte de una clave única compuesta</text><line x1="1024" y1="51" x2="1072" y2="51" stroke="#3f4a5a" stroke-width="1.4"/><path d="M1031 45 L1031 57" stroke="#3f4a5a" stroke-width="1.4"/><path d="M1036 45 L1036 57" stroke="#3f4a5a" stroke-width="1.4"/><path d="M1058 51 L1072 58 M1058 51 L1072 51 M1058 51 L1072 44" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="1052" cy="51" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/><text x="1082" y="55">uno a muchos (la pata de gallo es el lado "muchos"; el círculo, "puede ser cero")</text></g>
+<path d="M786.0 215.9 L844.5 215.9 L844.5 263.1 L1095.5 263.1 L1095.5 177.9 L1140.0 177.9" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_region_generacion</title></path>
+<path d="M800 215.9 L786 208.9 M800 215.9 L786 215.9 M800 215.9 L786 222.9" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="806" cy="215.9" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M1133 183.9 L1133 171.9" stroke="#3f4a5a" stroke-width="1.4"/><path d="M1128 183.9 L1128 171.9" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M907.0 196.9 L853.5 196.9 L853.5 177.9 L786.0 177.9" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_pokedex_regional_region</title></path>
+<path d="M893 196.9 L907 203.9 M893 196.9 L907 196.9 M893 196.9 L907 189.9" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="887" cy="196.9" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M793 171.9 L793 183.9" stroke="#3f4a5a" stroke-width="1.4"/><path d="M798 171.9 L798 183.9" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M701.0 290.8 L701.0 225.4" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_especie_region</title></path>
+<path d="M701 276.8 L708 290.8 M701 276.8 L701 290.8 M701 276.8 L694 290.8" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="701" cy="270.8" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M695 232.4 L707 232.4" stroke="#3f4a5a" stroke-width="1.4"/><path d="M695 237.4 L707 237.4" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M616.0 461.3 L553.5 461.3 L553.5 272.1 L300.0 272.1 L300.0 177.9 L252.0 177.9" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_especie_genero</title></path>
+<path d="M602 461.3 L616 468.3 M602 461.3 L616 461.3 M602 461.3 L616 454.3" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="596" cy="461.3" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M259 171.9 L259 183.9" stroke="#3f4a5a" stroke-width="1.4"/><path d="M264 171.9 L264 183.9" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M992.0 290.8 L992.0 244.4" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_numero_regional_pokedex</title></path>
+<path d="M992 276.8 L999 290.8 M992 276.8 L992 290.8 M992 276.8 L985 290.8" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="992" cy="270.8" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M986 251.4 L998 251.4" stroke="#3f4a5a" stroke-width="1.4"/><path d="M986 256.4 L998 256.4" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M907.0 347.3 L862.5 347.3 L862.5 328.3 L787.0 328.3" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_numero_regional_especie</title></path>
+<path d="M893 347.3 L907 354.3 M893 347.3 L907 347.3 M893 347.3 L907 340.3" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="887" cy="347.3" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M794 322.3 L794 334.3" stroke="#3f4a5a" stroke-width="1.4"/><path d="M799 322.3 L799 334.3" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M536.0 328.3 L562.5 328.3 L562.5 328.3 L616.0 328.3" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_evolucion_evolucion</title></path>
+<path d="M543 322.3 L543 334.3" stroke="#3f4a5a" stroke-width="1.4"/><circle cx="552" cy="328.3" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M609 334.3 L609 322.3" stroke="#3f4a5a" stroke-width="1.4"/><path d="M604 334.3 L604 322.3" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M536.0 347.3 L571.5 347.3 L571.5 336.3 L616.0 336.3" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_evolucion_preevolucion</title></path>
+<path d="M550 347.3 L536 340.3 M550 347.3 L536 347.3 M550 347.3 L536 354.3" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="556" cy="347.3" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M609 342.3 L609 330.3" stroke="#3f4a5a" stroke-width="1.4"/><path d="M604 342.3 L604 330.3" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M338.0 366.3 L309.0 366.3 L309.0 328.3 L280.0 328.3" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_evolucion_metodo</title></path>
+<path d="M324 366.3 L338 373.3 M324 366.3 L338 366.3 M324 366.3 L338 359.3" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="318" cy="366.3" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M287 322.3 L287 334.3" stroke="#3f4a5a" stroke-width="1.4"/><path d="M292 322.3 L292 334.3" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M338.0 404.3 L318.0 404.3 L318.0 592.7 L252.0 592.7" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_evolucion_objeto</title></path>
+<path d="M324 404.3 L338 411.3 M324 404.3 L338 404.3 M324 404.3 L338 397.3" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="318" cy="404.3" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M259 586.7 L259 598.7" stroke="#3f4a5a" stroke-width="1.4"/><circle cx="268" cy="592.7" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M701.5 555.2 L701.5 508.8" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_pokemon_especie</title></path>
+<path d="M701.5 541.2 L708.5 555.2 M701.5 541.2 L701.5 555.2 M701.5 541.2 L694.5 555.2" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="701.5" cy="535.2" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M695.5 515.8 L707.5 515.8" stroke="#3f4a5a" stroke-width="1.4"/><path d="M695.5 520.8 L707.5 520.8" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M711.5 838.6 L711.5 792.2" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_forma_pokemon</title></path>
+<path d="M711.5 824.6 L718.5 838.6 M711.5 824.6 L711.5 838.6 M711.5 824.6 L704.5 838.6" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="711.5" cy="818.6" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M705.5 799.2 L717.5 799.2" stroke="#3f4a5a" stroke-width="1.4"/><path d="M705.5 804.2 L717.5 804.2" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M616.0 933.1 L580.5 933.1 L580.5 1045.5 L529.0 1045.5" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_forma_categoria</title></path>
+<path d="M602 933.1 L616 940.1 M602 933.1 L616 933.1 M602 933.1 L616 926.1" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="596" cy="933.1" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M536 1039.5 L536 1051.5" stroke="#3f4a5a" stroke-width="1.4"/><path d="M541 1039.5 L541 1051.5" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M907.0 876.1 L871.5 876.1 L871.5 876.1 L807.0 876.1" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_forma_tipo_forma</title></path>
+<path d="M893 876.1 L907 883.1 M893 876.1 L907 876.1 M893 876.1 L907 869.1" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="887" cy="876.1" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M814 870.1 L814 882.1" stroke="#3f4a5a" stroke-width="1.4"/><path d="M819 870.1 L819 882.1" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M1077.0 914.1 L1104.5 914.1 L1104.5 876.1 L1140.0 876.1" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_forma_tipo_tipo</title></path>
+<path d="M1091 914.1 L1077 907.1 M1091 914.1 L1077 914.1 M1091 914.1 L1077 921.1" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="1097" cy="914.1" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M1133 882.1 L1133 870.1" stroke="#3f4a5a" stroke-width="1.4"/><path d="M1128 882.1 L1128 870.1" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M508.0 876.1 L589.5 876.1 L589.5 876.1 L616.0 876.1" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_imagen_forma</title></path>
+<path d="M522 876.1 L508 869.1 M522 876.1 L508 876.1 M522 876.1 L508 883.1" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="528" cy="876.1" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M609 882.1 L609 870.1" stroke="#3f4a5a" stroke-width="1.4"/><path d="M604 882.1 L604 870.1" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M508.0 592.7 L598.5 592.7 L598.5 592.7 L616.0 592.7" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_voz_pokemon</title></path>
+<path d="M522 592.7 L508 585.7 M522 592.7 L508 592.7 M522 592.7 L508 599.7" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="528" cy="592.7" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M609 598.7 L609 586.7" stroke="#3f4a5a" stroke-width="1.4"/><path d="M604 598.7 L604 586.7" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M1225.0 735.2 L1225.0 838.6" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_ataque_tipo</title></path>
+<path d="M1225 749.2 L1218 735.2 M1225 749.2 L1225 735.2 M1225 749.2 L1232 735.2" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="1225" cy="755.2" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M1231 831.6 L1219 831.6" stroke="#3f4a5a" stroke-width="1.4"/><path d="M1231 826.6 L1219 826.6" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M1338.0 649.7 L1362.5 649.7 L1362.5 592.7 L1396.0 592.7" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_ataque_categoria</title></path>
+<path d="M1352 649.7 L1338 642.7 M1352 649.7 L1338 649.7 M1352 649.7 L1338 656.7" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="1358" cy="649.7" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M1389 598.7 L1389 586.7" stroke="#3f4a5a" stroke-width="1.4"/><path d="M1384 598.7 L1384 586.7" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M1338.0 725.7 L1371.5 725.7 L1371.5 177.9 L1310.0 177.9" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_ataque_generacion</title></path>
+<path d="M1352 725.7 L1338 718.7 M1352 725.7 L1338 725.7 M1352 725.7 L1338 732.7" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="1358" cy="725.7" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M1317 171.9 L1317 183.9" stroke="#3f4a5a" stroke-width="1.4"/><path d="M1322 171.9 L1322 183.9" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M907.0 592.7 L880.5 592.7 L880.5 592.7 L827.0 592.7" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_pokemon_ataque_pokemon</title></path>
+<path d="M893 592.7 L907 599.7 M893 592.7 L907 592.7 M893 592.7 L907 585.7" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="887" cy="592.7" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M834 586.7 L834 598.7" stroke="#3f4a5a" stroke-width="1.4"/><path d="M839 586.7 L839 598.7" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M1077.0 611.7 L1113.5 611.7 L1113.5 592.7 L1140.0 592.7" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_pokemon_ataque_ataque</title></path>
+<path d="M1091 611.7 L1077 604.7 M1091 611.7 L1077 611.7 M1091 611.7 L1077 618.7" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="1097" cy="611.7" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M1133 598.7 L1133 586.7" stroke="#3f4a5a" stroke-width="1.4"/><path d="M1128 598.7 L1128 586.7" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M1225.0 290.8 L1225.0 206.4" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_habilidad_generacion</title></path>
+<path d="M1225 276.8 L1232 290.8 M1225 276.8 L1225 290.8 M1225 276.8 L1218 290.8" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="1225" cy="270.8" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M1219 213.4 L1231 213.4" stroke="#3f4a5a" stroke-width="1.4"/><path d="M1219 218.4 L1231 218.4" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M907.0 684.7 L889.5 684.7 L889.5 600.7 L827.0 600.7" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_pokemon_habilidad_pokemon</title></path>
+<path d="M893 684.7 L907 691.7 M893 684.7 L907 684.7 M893 684.7 L907 677.7" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="887" cy="684.7" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M834 594.7 L834 606.7" stroke="#3f4a5a" stroke-width="1.4"/><path d="M839 594.7 L839 606.7" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M1078.0 703.7 L1122.5 703.7 L1122.5 328.3 L1140.0 328.3" fill="none" stroke="#3f4a5a" stroke-width="1.4" stroke-linejoin="round"><title>fk_pokemon_habilidad_habilidad</title></path>
+<path d="M1092 703.7 L1078 696.7 M1092 703.7 L1078 703.7 M1092 703.7 L1078 710.7" stroke="#3f4a5a" stroke-width="1.4" fill="none"/><circle cx="1098" cy="703.7" r="4" fill="#fff" stroke="#3f4a5a" stroke-width="1.4"/>
+<path d="M1133 334.3 L1133 322.3" stroke="#3f4a5a" stroke-width="1.4"/><path d="M1128 334.3 L1128 322.3" stroke="#3f4a5a" stroke-width="1.4"/>
+<g class="tabla" id="t-generacion">
+<rect x="1140" y="140.4" width="170" height="66" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M1140 146.4 a6 6 0 0 1 6 -6 h158 a6 6 0 0 1 6 6 v22 h-170 z" fill="#1f2a37"/>
+<text x="1225" y="159.4" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">generacion</text>
+<text x="1148" y="182.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="1198" y="182.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_generacion</text>
+<rect x="1141" y="187.4" width="168" height="19" fill="#f4f6f9"/>
+<text x="1148" y="201.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7e22ce">UK</text>
+<text x="1198" y="201.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">nombre</text>
+</g>
+<g class="tabla" id="t-region">
+<rect x="616" y="140.4" width="170" height="85" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M616 146.4 a6 6 0 0 1 6 -6 h158 a6 6 0 0 1 6 6 v22 h-170 z" fill="#1f2a37"/>
+<text x="701" y="159.4" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">region</text>
+<text x="624" y="182.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="674" y="182.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_region</text>
+<rect x="617" y="187.4" width="168" height="19" fill="#f4f6f9"/>
+<text x="624" y="201.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7e22ce">UK</text>
+<text x="674" y="201.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">nombre</text>
+<text x="624" y="220.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="674" y="220.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">id_generacion</text>
+</g>
+<g class="tabla" id="t-pokedex_regional">
+<rect x="907" y="140.4" width="170" height="104" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M907 146.4 a6 6 0 0 1 6 -6 h158 a6 6 0 0 1 6 6 v22 h-170 z" fill="#1f2a37"/>
+<text x="992" y="159.4" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">pokedex_regional</text>
+<text x="915" y="182.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="965" y="182.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_pokedex</text>
+<rect x="908" y="187.4" width="168" height="19" fill="#f4f6f9"/>
+<text x="915" y="201.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="965" y="201.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">id_region</text>
+<text x="915" y="220.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7e22ce">UK</text>
+<text x="965" y="220.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">nombre</text>
+<rect x="908" y="225.4" width="168" height="19" fill="#f4f6f9"/>
+<text x="965" y="239.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">descripcion</text>
+</g>
+<g class="tabla" id="t-tipo">
+<rect x="1140" y="838.6" width="170" height="66" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M1140 844.6 a6 6 0 0 1 6 -6 h158 a6 6 0 0 1 6 6 v22 h-170 z" fill="#1f2a37"/>
+<text x="1225" y="857.6" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">tipo</text>
+<text x="1148" y="880.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="1198" y="880.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_tipo</text>
+<rect x="1141" y="885.6" width="168" height="19" fill="#f4f6f9"/>
+<text x="1148" y="899.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7e22ce">UK</text>
+<text x="1198" y="899.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">nombre</text>
+</g>
+<g class="tabla" id="t-genero">
+<rect x="82" y="140.4" width="170" height="85" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M82 146.4 a6 6 0 0 1 6 -6 h158 a6 6 0 0 1 6 6 v22 h-170 z" fill="#1f2a37"/>
+<text x="167" y="159.4" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">genero</text>
+<text x="90" y="182.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="140" y="182.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_genero</text>
+<rect x="83" y="187.4" width="168" height="19" fill="#f4f6f9"/>
+<text x="90" y="201.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7e22ce">UK</text>
+<text x="140" y="201.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">nombre</text>
+<text x="140" y="220.4" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">descripcion</text>
+</g>
+<g class="tabla" id="t-especie">
+<rect x="616" y="290.8" width="171" height="218" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M616 296.8 a6 6 0 0 1 6 -6 h159 a6 6 0 0 1 6 6 v22 h-171 z" fill="#1f2a37"/>
+<text x="701.5" y="309.8" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">especie</text>
+<text x="624" y="332.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="674" y="332.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">numero_nacional</text>
+<rect x="617" y="337.8" width="169" height="19" fill="#f4f6f9"/>
+<text x="624" y="351.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7e22ce">UK</text>
+<text x="674" y="351.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">nombre</text>
+<text x="624" y="370.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7e22ce">UK</text>
+<text x="674" y="370.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">nombre_japones</text>
+<rect x="617" y="375.8" width="169" height="19" fill="#f4f6f9"/>
+<text x="674" y="389.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">nombre_romaji</text>
+<text x="674" y="408.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">categoria</text>
+<rect x="617" y="413.8" width="169" height="19" fill="#f4f6f9"/>
+<text x="674" y="427.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">descripcion</text>
+<text x="624" y="446.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="674" y="446.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">id_region</text>
+<rect x="617" y="451.8" width="169" height="19" fill="#f4f6f9"/>
+<text x="624" y="465.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="674" y="465.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">id_genero</text>
+<text x="674" y="484.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">es_legendario</text>
+<rect x="617" y="489.8" width="169" height="19" fill="#f4f6f9"/>
+<text x="674" y="503.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">es_mitico</text>
+</g>
+<g class="tabla" id="t-numero_regional">
+<rect x="907" y="290.8" width="171" height="85" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M907 296.8 a6 6 0 0 1 6 -6 h159 a6 6 0 0 1 6 6 v22 h-171 z" fill="#1f2a37"/>
+<text x="992.5" y="309.8" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">numero_regional</text>
+<text x="915" y="332.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="935" y="332.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="965" y="332.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_pokedex</text>
+<rect x="908" y="337.8" width="169" height="19" fill="#f4f6f9"/>
+<text x="915" y="351.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="935" y="351.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="965" y="351.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">numero_nacional</text>
+<text x="915" y="370.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7e22ce">UK*</text>
+<text x="965" y="370.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">numero_regional</text>
+</g>
+<g class="tabla" id="t-metodo_evolucion">
+<rect x="82" y="290.8" width="198" height="66" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M82 296.8 a6 6 0 0 1 6 -6 h186 a6 6 0 0 1 6 6 v22 h-198 z" fill="#1f2a37"/>
+<text x="181" y="309.8" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">metodo_evolucion</text>
+<text x="90" y="332.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="140" y="332.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_metodo_evolucion</text>
+<rect x="83" y="337.8" width="196" height="19" fill="#f4f6f9"/>
+<text x="90" y="351.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7e22ce">UK</text>
+<text x="140" y="351.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">nombre</text>
+</g>
+<g class="tabla" id="t-objeto">
+<rect x="82" y="555.2" width="170" height="66" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M82 561.2 a6 6 0 0 1 6 -6 h158 a6 6 0 0 1 6 6 v22 h-170 z" fill="#1f2a37"/>
+<text x="167" y="574.2" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">objeto</text>
+<text x="90" y="597.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="140" y="597.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_objeto</text>
+<rect x="83" y="602.2" width="168" height="19" fill="#f4f6f9"/>
+<text x="90" y="616.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7e22ce">UK</text>
+<text x="140" y="616.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">nombre</text>
+</g>
+<g class="tabla" id="t-evolucion">
+<rect x="338" y="290.8" width="198" height="123" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M338 296.8 a6 6 0 0 1 6 -6 h186 a6 6 0 0 1 6 6 v22 h-198 z" fill="#1f2a37"/>
+<text x="437" y="309.8" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">evolucion</text>
+<text x="346" y="332.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="366" y="332.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="396" y="332.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">numero_evolucion</text>
+<rect x="339" y="337.8" width="196" height="19" fill="#f4f6f9"/>
+<text x="346" y="351.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="396" y="351.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">numero_preevolucion</text>
+<text x="346" y="370.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="396" y="370.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">id_metodo_evolucion</text>
+<rect x="339" y="375.8" width="196" height="19" fill="#f4f6f9"/>
+<text x="396" y="389.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">nivel_minimo</text>
+<text x="346" y="408.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="396" y="408.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">id_objeto</text>
+</g>
+<g class="tabla" id="t-pokemon">
+<rect x="616" y="555.2" width="211" height="237" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M616 561.2 a6 6 0 0 1 6 -6 h199 a6 6 0 0 1 6 6 v22 h-211 z" fill="#1f2a37"/>
+<text x="721.5" y="574.2" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">pokemon</text>
+<text x="624" y="597.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="674" y="597.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_pokemon</text>
+<rect x="617" y="602.2" width="209" height="19" fill="#f4f6f9"/>
+<text x="624" y="616.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="674" y="616.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">numero_nacional</text>
+<text x="674" y="635.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">es_principal</text>
+<rect x="617" y="640.2" width="209" height="19" fill="#f4f6f9"/>
+<text x="674" y="654.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">altura_m</text>
+<text x="674" y="673.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">peso_kg</text>
+<rect x="617" y="678.2" width="209" height="19" fill="#f4f6f9"/>
+<text x="674" y="692.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">ps_base</text>
+<text x="674" y="711.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">ataque_base</text>
+<rect x="617" y="716.2" width="209" height="19" fill="#f4f6f9"/>
+<text x="674" y="730.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">defensa_base</text>
+<text x="674" y="749.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">ataque_especial_base</text>
+<rect x="617" y="754.2" width="209" height="19" fill="#f4f6f9"/>
+<text x="674" y="768.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">defensa_especial_base</text>
+<text x="674" y="787.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">velocidad_base</text>
+</g>
+<g class="tabla" id="t-categoria_forma">
+<rect x="338" y="1008" width="191" height="66" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M338 1014 a6 6 0 0 1 6 -6 h179 a6 6 0 0 1 6 6 v22 h-191 z" fill="#1f2a37"/>
+<text x="433.5" y="1027" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">categoria_forma</text>
+<text x="346" y="1050" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="396" y="1050" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_categoria_forma</text>
+<rect x="339" y="1055" width="189" height="19" fill="#f4f6f9"/>
+<text x="346" y="1069" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7e22ce">UK</text>
+<text x="396" y="1069" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">nombre</text>
+</g>
+<g class="tabla" id="t-forma">
+<rect x="616" y="838.6" width="191" height="123" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M616 844.6 a6 6 0 0 1 6 -6 h179 a6 6 0 0 1 6 6 v22 h-191 z" fill="#1f2a37"/>
+<text x="711.5" y="857.6" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">forma</text>
+<text x="624" y="880.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="674" y="880.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_forma</text>
+<rect x="617" y="885.6" width="189" height="19" fill="#f4f6f9"/>
+<text x="624" y="899.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="644" y="899.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7e22ce">UK*</text>
+<text x="674" y="899.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">id_pokemon</text>
+<text x="624" y="918.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7e22ce">UK*</text>
+<text x="674" y="918.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">nombre</text>
+<rect x="617" y="923.6" width="189" height="19" fill="#f4f6f9"/>
+<text x="624" y="937.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="674" y="937.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">id_categoria_forma</text>
+<text x="674" y="956.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">es_principal</text>
+</g>
+<g class="tabla" id="t-forma_tipo">
+<rect x="907" y="838.6" width="170" height="85" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M907 844.6 a6 6 0 0 1 6 -6 h158 a6 6 0 0 1 6 6 v22 h-170 z" fill="#1f2a37"/>
+<text x="992" y="857.6" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">forma_tipo</text>
+<text x="915" y="880.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="935" y="880.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="965" y="880.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_forma</text>
+<rect x="908" y="885.6" width="168" height="19" fill="#f4f6f9"/>
+<text x="915" y="899.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="965" y="899.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">posicion</text>
+<text x="915" y="918.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="935" y="918.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7e22ce">UK*</text>
+<text x="965" y="918.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">id_tipo</text>
+</g>
+<g class="tabla" id="t-imagen">
+<rect x="338" y="838.6" width="170" height="85" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M338 844.6 a6 6 0 0 1 6 -6 h158 a6 6 0 0 1 6 6 v22 h-170 z" fill="#1f2a37"/>
+<text x="423" y="857.6" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">imagen</text>
+<text x="346" y="880.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="366" y="880.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="396" y="880.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_forma</text>
+<rect x="339" y="885.6" width="168" height="19" fill="#f4f6f9"/>
+<text x="346" y="899.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="396" y="899.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">es_variocolor</text>
+<text x="396" y="918.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">ruta</text>
+</g>
+<g class="tabla" id="t-voz">
+<rect x="338" y="555.2" width="170" height="85" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M338 561.2 a6 6 0 0 1 6 -6 h158 a6 6 0 0 1 6 6 v22 h-170 z" fill="#1f2a37"/>
+<text x="423" y="574.2" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">voz</text>
+<text x="346" y="597.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="366" y="597.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="396" y="597.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_pokemon</text>
+<rect x="339" y="602.2" width="168" height="19" fill="#f4f6f9"/>
+<text x="346" y="616.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="396" y="616.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">es_clasica</text>
+<text x="396" y="635.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">ruta</text>
+</g>
+<g class="tabla" id="t-categoria_ataque">
+<rect x="1396" y="555.2" width="198" height="66" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M1396 561.2 a6 6 0 0 1 6 -6 h186 a6 6 0 0 1 6 6 v22 h-198 z" fill="#1f2a37"/>
+<text x="1495" y="574.2" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">categoria_ataque</text>
+<text x="1404" y="597.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="1454" y="597.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_categoria_ataque</text>
+<rect x="1397" y="602.2" width="196" height="19" fill="#f4f6f9"/>
+<text x="1404" y="616.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7e22ce">UK</text>
+<text x="1454" y="616.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">nombre</text>
+</g>
+<g class="tabla" id="t-ataque">
+<rect x="1140" y="555.2" width="198" height="180" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M1140 561.2 a6 6 0 0 1 6 -6 h186 a6 6 0 0 1 6 6 v22 h-198 z" fill="#1f2a37"/>
+<text x="1239" y="574.2" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">ataque</text>
+<text x="1148" y="597.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="1198" y="597.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_ataque</text>
+<rect x="1141" y="602.2" width="196" height="19" fill="#f4f6f9"/>
+<text x="1148" y="616.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7e22ce">UK*</text>
+<text x="1198" y="616.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">nombre</text>
+<text x="1148" y="635.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="1198" y="635.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">id_tipo</text>
+<rect x="1141" y="640.2" width="196" height="19" fill="#f4f6f9"/>
+<text x="1148" y="654.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="1168" y="654.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7e22ce">UK*</text>
+<text x="1198" y="654.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">id_categoria_ataque</text>
+<text x="1198" y="673.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">potencia</text>
+<rect x="1141" y="678.2" width="196" height="19" fill="#f4f6f9"/>
+<text x="1198" y="692.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">precision_pct</text>
+<text x="1198" y="711.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">pp</text>
+<rect x="1141" y="716.2" width="196" height="19" fill="#f4f6f9"/>
+<text x="1148" y="730.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="1198" y="730.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">id_generacion</text>
+</g>
+<g class="tabla" id="t-pokemon_ataque">
+<rect x="907" y="555.2" width="170" height="66" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M907 561.2 a6 6 0 0 1 6 -6 h158 a6 6 0 0 1 6 6 v22 h-170 z" fill="#1f2a37"/>
+<text x="992" y="574.2" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">pokemon_ataque</text>
+<text x="915" y="597.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="935" y="597.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="965" y="597.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_pokemon</text>
+<rect x="908" y="602.2" width="168" height="19" fill="#f4f6f9"/>
+<text x="915" y="616.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="935" y="616.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="965" y="616.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_ataque</text>
+</g>
+<g class="tabla" id="t-habilidad">
+<rect x="1140" y="290.8" width="170" height="104" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M1140 296.8 a6 6 0 0 1 6 -6 h158 a6 6 0 0 1 6 6 v22 h-170 z" fill="#1f2a37"/>
+<text x="1225" y="309.8" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">habilidad</text>
+<text x="1148" y="332.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="1198" y="332.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_habilidad</text>
+<rect x="1141" y="337.8" width="168" height="19" fill="#f4f6f9"/>
+<text x="1148" y="351.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7e22ce">UK</text>
+<text x="1198" y="351.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">nombre</text>
+<text x="1198" y="370.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">descripcion</text>
+<rect x="1141" y="375.8" width="168" height="19" fill="#f4f6f9"/>
+<text x="1148" y="389.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="1198" y="389.8" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">id_generacion</text>
+</g>
+<g class="tabla" id="t-pokemon_habilidad">
+<rect x="907" y="647.2" width="171" height="85" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M907 653.2 a6 6 0 0 1 6 -6 h159 a6 6 0 0 1 6 6 v22 h-171 z" fill="#1f2a37"/>
+<text x="992.5" y="666.2" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">pokemon_habilidad</text>
+<text x="915" y="689.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="935" y="689.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="965" y="689.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_pokemon</text>
+<rect x="908" y="694.2" width="169" height="19" fill="#f4f6f9"/>
+<text x="915" y="708.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="935" y="708.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1f4f99">FK</text>
+<text x="965" y="708.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_habilidad</text>
+<text x="965" y="727.2" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">es_oculta</text>
+</g>
+<g class="tabla" id="t-auditoria">
+<rect x="82" y="1008" width="170" height="180" rx="6" fill="#ffffff" stroke="#8c97a6" stroke-width="1.2"/>
+<path d="M82 1014 a6 6 0 0 1 6 -6 h158 a6 6 0 0 1 6 6 v22 h-170 z" fill="#1f2a37"/>
+<text x="167" y="1027" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14" font-weight="700" fill="#ffffff">auditoria</text>
+<text x="90" y="1050" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#b45309">PK</text>
+<text x="140" y="1050" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430" text-decoration="underline" font-weight="700">id_auditoria</text>
+<rect x="83" y="1055" width="168" height="19" fill="#f4f6f9"/>
+<text x="140" y="1069" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">fecha</text>
+<text x="140" y="1088" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">usuario_bd</text>
+<rect x="83" y="1093" width="168" height="19" fill="#f4f6f9"/>
+<text x="140" y="1107" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">responsable</text>
+<text x="140" y="1126" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">accion</text>
+<rect x="83" y="1131" width="168" height="19" fill="#f4f6f9"/>
+<text x="140" y="1145" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">tabla</text>
+<text x="140" y="1164" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">id_registro</text>
+<rect x="83" y="1169" width="168" height="19" fill="#f4f6f9"/>
+<text x="140" y="1183" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1b2430">descripcion</text>
+</g>
+</svg>

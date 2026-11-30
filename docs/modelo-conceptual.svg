@@ -1,0 +1,282 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2300" height="1960" viewBox="0 0 2300 1960">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="52" font-family="'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700" fill="#1b2430">Modelo conceptual (MER) · Pokédex Nacional</text>
+<text x="40" y="82" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#5b6676">Notación de Chen: rectángulo = entidad (atributo clave subrayado), rombo = relación, óvalo = atributo de la relación, doble rectángulo = entidad débil. Junto a cada entidad, su cardinalidad.</text>
+<line x1="330" y1="300" x2="600.0" y2="380.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="330" y1="300" x2="261.4" y2="236.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="950" y1="230" x2="801.9" y2="380.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="950" y1="230" x2="1240.0" y2="196.4" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1720" y1="330" x2="1475.2" y2="218.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1720" y1="330" x2="2010.4" y2="520.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1390" y1="390" x2="1390.0" y2="520.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1390" y1="390" x2="1390.0" y2="218.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1050" y1="560" x2="860.0" y2="511.4" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1050" y1="560" x2="1240.0" y2="564.5" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="330" y1="470" x2="560.0" y2="425.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="330" y1="470" x2="560.0" y2="525.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="330" y1="470" x2="211.9" y2="680.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="330" y1="470" x2="490.2" y2="680.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="710" y1="850" x2="710.0" y2="1000.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="710" y1="850" x2="710.0" y2="566.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1050" y1="880" x2="860.0" y2="1010.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1050" y1="880" x2="1240.0" y2="839.8" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1720" y1="700" x2="1536.7" y2="760.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1720" y1="700" x2="1973.2" y2="598.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="440" y1="1100" x2="340.0" y2="1099.6" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="440" y1="1100" x2="560.0" y2="1092.9" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1050" y1="1080" x2="860.0" y2="1082.2" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1050" y1="1080" x2="1240.0" y2="1072.2" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1760" y1="870" x2="1514.6" y2="1000.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1760" y1="870" x2="2031.1" y2="598.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1730" y1="1080" x2="1540.0" y2="1072.2" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1730" y1="1080" x2="1920.0" y2="1057.1" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="710" y1="1300" x2="710.0" y2="1440.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="710" y1="1300" x2="710.0" y2="1168.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1390" y1="1290" x2="1390.0" y2="1132.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1390" y1="1290" x2="1390.0" y2="1440.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="440" y1="1488" x2="340.0" y2="1488.4" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="440" y1="1488" x2="560.0" y2="1488.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1050" y1="1488" x2="860.0" y2="1488.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="1050" y1="1488" x2="1240.0" y2="1483.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="710" y1="1650" x2="710.0" y2="1536.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<line x1="710" y1="1650" x2="710.0" y2="1760.0" stroke="#3f4a5a" stroke-width="1.6"/>
+<polygon points="270,300 330,272 390,300 330,328" fill="#fff4dc" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="330" y="305" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2430">tiene</text>
+<polygon points="865.8,230 950,202 1034.2,230 950,258" fill="#fff4dc" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="950" y="235" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2430">es originaria de</text>
+<polygon points="1660,330 1720,302 1780,330 1720,358" fill="#fff4dc" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="1720" y="335" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2430">aparece en</text>
+<polygon points="1326.8,390 1390,362 1453.2,390 1390,418" fill="#fff4dc" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="1390" y="395" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2430">pertenece a</text>
+<line x1="1050" y1="588" x2="1050" y2="606" stroke="#3f4a5a" stroke-width="1.2"/>
+<ellipse cx="1050" cy="622" rx="87" ry="16" fill="#ffffff" stroke="#3f4a5a" stroke-width="1.2"/>
+<text x="1050" y="627" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1b2430">número regional</text>
+<polygon points="974.2,560 1050,532 1125.8,560 1050,588" fill="#fff4dc" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="1050" y="565" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2430">se registra en</text>
+<line x1="258.4" y1="470" x2="228.39999999999998" y2="470" stroke="#3f4a5a" stroke-width="1.2"/>
+<ellipse cx="155.2" cy="470" rx="73.19999999999999" ry="16" fill="#ffffff" stroke="#3f4a5a" stroke-width="1.2"/>
+<text x="155.2" y="475" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1b2430">nivel mínimo</text>
+<polygon points="258.4,470 330,442 401.6,470 330,498" fill="#fff4dc" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="330" y="475" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2430">evoluciona de</text>
+<polygon points="634.2,850 710,822 785.8,850 710,878" fill="#fff4dc" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="710" y="855" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2430">es variante de</text>
+<line x1="1050" y1="908" x2="1050" y2="926" stroke="#3f4a5a" stroke-width="1.2"/>
+<ellipse cx="1050" cy="942" rx="62" ry="16" fill="#ffffff" stroke="#3f4a5a" stroke-width="1.2"/>
+<text x="1050" y="947" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1b2430">es oculta</text>
+<polygon points="990,880 1050,852 1110,880 1050,908" fill="#fff4dc" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="1050" y="885" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2430">tiene</text>
+<polygon points="1660,700 1720,672 1780,700 1720,728" fill="#fff4dc" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="1720" y="705" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2430">aparece en</text>
+<polygon points="364.2,1100 440,1072 515.8,1100 440,1128" fill="#fff4dc" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="440" y="1105" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2430">es el grito de</text>
+<polygon points="990,1080 1050,1052 1110,1080 1050,1108" fill="#fff4dc" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="1050" y="1085" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2430">aprende</text>
+<polygon points="1700,870 1760,842 1820,870 1760,898" fill="#fff4dc" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="1760" y="875" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2430">aparece en</text>
+<polygon points="1650,1080 1730,1052 1810,1080 1730,1108" fill="#fff4dc" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="1730" y="1085" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2430">se clasifica en</text>
+<polygon points="638.4,1300 710,1272 781.6,1300 710,1328" fill="#fff4dc" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="710" y="1305" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2430">es aspecto de</text>
+<polygon points="1330,1290 1390,1262 1450,1290 1390,1318" fill="#fff4dc" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="1390" y="1295" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2430">es de</text>
+<polygon points="380,1488 440,1460 500,1488 440,1516" fill="#fff4dc" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="440" y="1493" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2430">muestra</text>
+<line x1="1050" y1="1516" x2="1050" y2="1534" stroke="#3f4a5a" stroke-width="1.2"/>
+<ellipse cx="1050" cy="1550" rx="62" ry="16" fill="#ffffff" stroke="#3f4a5a" stroke-width="1.2"/>
+<text x="1050" y="1555" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1b2430">posición</text>
+<polygon points="990,1488 1050,1460 1110,1488 1050,1516" fill="#fff4dc" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="1050" y="1493" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2430">es de tipo</text>
+<polygon points="630,1650 710,1622 790,1650 710,1678" fill="#fff4dc" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="710" y="1655" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2430">se clasifica en</text>
+<rect x="60" y="140" width="300" height="96" rx="4" fill="#eef3fb" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="210" y="163" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2430">GÉNERO</text>
+<line x1="60" y1="172" x2="360" y2="172" stroke="#8c97a6"/>
+<text x="74" y="190" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430" text-decoration="underline" font-weight="700">id_género</text>
+<text x="74" y="208" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">nombre</text>
+<text x="74" y="226" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">descripción</text>
+<rect x="1240" y="140" width="300" height="78" rx="4" fill="#eef3fb" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="1390" y="163" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2430">REGIÓN</text>
+<line x1="1240" y1="172" x2="1540" y2="172" stroke="#8c97a6"/>
+<text x="1254" y="190" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430" text-decoration="underline" font-weight="700">id_región</text>
+<text x="1254" y="208" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">nombre</text>
+<rect x="560" y="380" width="300" height="186" rx="4" fill="#eef3fb" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="710" y="403" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2430">ESPECIE</text>
+<line x1="560" y1="412" x2="860" y2="412" stroke="#8c97a6"/>
+<text x="574" y="430" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430" text-decoration="underline" font-weight="700">número nacional</text>
+<text x="574" y="448" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">nombre</text>
+<text x="574" y="466" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">nombre japonés</text>
+<text x="574" y="484" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">nombre romaji</text>
+<text x="574" y="502" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">categoría</text>
+<text x="574" y="520" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">descripción</text>
+<text x="574" y="538" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">es legendario</text>
+<text x="574" y="556" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">es mítico</text>
+<rect x="1240" y="520" width="300" height="96" rx="4" fill="#eef3fb" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="1390" y="543" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2430">POKÉDEX REGIONAL</text>
+<line x1="1240" y1="552" x2="1540" y2="552" stroke="#8c97a6"/>
+<text x="1254" y="570" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430" text-decoration="underline" font-weight="700">id_pokédex</text>
+<text x="1254" y="588" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">nombre</text>
+<text x="1254" y="606" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">descripción</text>
+<rect x="1920" y="520" width="300" height="78" rx="4" fill="#eef3fb" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="2070" y="543" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2430">GENERACIÓN</text>
+<line x1="1920" y1="552" x2="2220" y2="552" stroke="#8c97a6"/>
+<text x="1934" y="570" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430" text-decoration="underline" font-weight="700">id_generación</text>
+<text x="1934" y="588" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">nombre</text>
+<rect x="40" y="680" width="300" height="78" rx="4" fill="#eef3fb" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="190" y="703" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2430">MÉTODO DE EVOLUCIÓN</text>
+<line x1="40" y1="712" x2="340" y2="712" stroke="#8c97a6"/>
+<text x="54" y="730" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430" text-decoration="underline" font-weight="700">id_método</text>
+<text x="54" y="748" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">nombre</text>
+<rect x="370" y="680" width="300" height="78" rx="4" fill="#eef3fb" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="520" y="703" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2430">OBJETO</text>
+<line x1="370" y1="712" x2="670" y2="712" stroke="#8c97a6"/>
+<text x="384" y="730" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430" text-decoration="underline" font-weight="700">id_objeto</text>
+<text x="384" y="748" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">nombre</text>
+<rect x="1240" y="760" width="300" height="96" rx="4" fill="#eef3fb" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="1390" y="783" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2430">HABILIDAD</text>
+<line x1="1240" y1="792" x2="1540" y2="792" stroke="#8c97a6"/>
+<text x="1254" y="810" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430" text-decoration="underline" font-weight="700">id_habilidad</text>
+<text x="1254" y="828" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">nombre</text>
+<text x="1254" y="846" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">descripción</text>
+<rect x="560" y="1000" width="300" height="168" rx="4" fill="#eef3fb" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="710" y="1023" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2430">POKÉMON</text>
+<line x1="560" y1="1032" x2="860" y2="1032" stroke="#8c97a6"/>
+<text x="574" y="1050" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430" text-decoration="underline" font-weight="700">id_pokémon</text>
+<text x="574" y="1068" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">es principal</text>
+<text x="574" y="1086" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">altura</text>
+<text x="574" y="1104" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">peso</text>
+<text x="574" y="1122" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">PS, ataque, defensa</text>
+<text x="574" y="1140" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">ataque y defensa especial</text>
+<text x="574" y="1158" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">velocidad</text>
+<rect x="1240" y="1000" width="300" height="132" rx="4" fill="#eef3fb" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="1390" y="1023" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2430">ATAQUE</text>
+<line x1="1240" y1="1032" x2="1540" y2="1032" stroke="#8c97a6"/>
+<text x="1254" y="1050" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430" text-decoration="underline" font-weight="700">id_ataque</text>
+<text x="1254" y="1068" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">nombre</text>
+<text x="1254" y="1086" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">poder</text>
+<text x="1254" y="1104" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">precisión</text>
+<text x="1254" y="1122" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">PP</text>
+<rect x="1920" y="1000" width="300" height="78" rx="4" fill="#eef3fb" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="2070" y="1023" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2430">CATEGORÍA DE ATAQUE</text>
+<line x1="1920" y1="1032" x2="2220" y2="1032" stroke="#8c97a6"/>
+<text x="1934" y="1050" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430" text-decoration="underline" font-weight="700">id_categoría</text>
+<text x="1934" y="1068" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">nombre</text>
+<rect x="35" y="1055" width="310" height="88" rx="4" fill="none" stroke="#3f4a5a" stroke-width="1.4"/>
+<rect x="40" y="1060" width="300" height="78" rx="4" fill="#f3f0ff" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="190" y="1083" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2430">VOZ</text>
+<line x1="40" y1="1092" x2="340" y2="1092" stroke="#8c97a6"/>
+<text x="54" y="1110" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">es clásica</text>
+<text x="54" y="1128" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">ruta</text>
+<rect x="560" y="1440" width="300" height="96" rx="4" fill="#eef3fb" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="710" y="1463" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2430">FORMA</text>
+<line x1="560" y1="1472" x2="860" y2="1472" stroke="#8c97a6"/>
+<text x="574" y="1490" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430" text-decoration="underline" font-weight="700">id_forma</text>
+<text x="574" y="1508" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">nombre</text>
+<text x="574" y="1526" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">es principal</text>
+<rect x="35" y="1445" width="310" height="88" rx="4" fill="none" stroke="#3f4a5a" stroke-width="1.4"/>
+<rect x="40" y="1450" width="300" height="78" rx="4" fill="#f3f0ff" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="190" y="1473" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2430">IMAGEN</text>
+<line x1="40" y1="1482" x2="340" y2="1482" stroke="#8c97a6"/>
+<text x="54" y="1500" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">es variocolor</text>
+<text x="54" y="1518" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">ruta</text>
+<rect x="1240" y="1440" width="300" height="78" rx="4" fill="#eef3fb" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="1390" y="1463" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2430">TIPO</text>
+<line x1="1240" y1="1472" x2="1540" y2="1472" stroke="#8c97a6"/>
+<text x="1254" y="1490" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430" text-decoration="underline" font-weight="700">id_tipo</text>
+<text x="1254" y="1508" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">nombre</text>
+<rect x="560" y="1760" width="300" height="78" rx="4" fill="#eef3fb" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="710" y="1783" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2430">CATEGORÍA DE FORMA</text>
+<line x1="560" y1="1792" x2="860" y2="1792" stroke="#8c97a6"/>
+<text x="574" y="1810" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430" text-decoration="underline" font-weight="700">id_categoría</text>
+<text x="574" y="1828" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">nombre</text>
+<rect x="1920" y="1440" width="300" height="186" rx="4" fill="#eef3fb" stroke="#3f4a5a" stroke-width="1.6"/>
+<text x="2070" y="1463" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2430">AUDITORÍA</text>
+<line x1="1920" y1="1472" x2="2220" y2="1472" stroke="#8c97a6"/>
+<text x="1934" y="1490" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430" text-decoration="underline" font-weight="700">id_auditoría</text>
+<text x="1934" y="1508" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">fecha</text>
+<text x="1934" y="1526" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">usuario</text>
+<text x="1934" y="1544" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">responsable</text>
+<text x="1934" y="1562" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">acción</text>
+<text x="1934" y="1580" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">tabla</text>
+<text x="1934" y="1598" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">registro</text>
+<text x="1934" y="1616" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1b2430">descripción</text>
+<rect x="565.9" y="361.8" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="575.7" y="376.8" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">N</text>
+<rect x="268.6" y="240.8" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="278.4" y="255.8" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">1</text>
+<rect x="808.1" y="352.7" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="817.9" y="367.7" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">N</text>
+<rect x="1204.6" y="188.3" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="1214.4" y="203.3" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">1</text>
+<rect x="1488.1" y="217.4" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="1497.9" y="232.4" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">N</text>
+<rect x="1980.3" y="495.7" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="1990.1" y="510.7" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">1</text>
+<rect x="1380.2" y="493.0" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="1390.0" y="508.0" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">N</text>
+<rect x="1380.2" y="223.0" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="1390.0" y="238.0" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">1</text>
+<rect x="874.9" y="506.7" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="884.7" y="521.7" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">N</text>
+<rect x="1204.4" y="552.9" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="1214.2" y="567.9" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">M</text>
+<rect x="435.5" y="427.5" width="110.8" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="490.9" y="442.5" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">N (evolución)</text>
+<rect x="414.5" y="495.2" width="133.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="481.3" y="510.2" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">1 (preevolución)</text>
+<rect x="212.3" y="650.9" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="222.1" y="665.9" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">1</text>
+<rect x="451.5" y="646.1" width="42.4" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="472.7" y="661.1" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">0..1</text>
+<rect x="700.2" y="973.0" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="710.0" y="988.0" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">N</text>
+<rect x="700.2" y="571.0" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="710.0" y="586.0" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">1</text>
+<rect x="870.1" y="985.4" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="879.9" y="1000.4" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">N</text>
+<rect x="1205.2" y="834.1" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="1215.0" y="849.1" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">M</text>
+<rect x="1550.9" y="741.1" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="1560.7" y="756.1" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">N</text>
+<rect x="1940.1" y="596.4" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="1949.9" y="611.4" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">1</text>
+<rect x="356.0" y="1088.7" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="365.8" y="1103.7" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">N</text>
+<rect x="524.5" y="1083.4" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="534.3" y="1098.4" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">1</text>
+<rect x="876.0" y="1070.9" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="885.8" y="1085.9" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">N</text>
+<rect x="1204.4" y="1062.2" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="1214.2" y="1077.2" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">M</text>
+<rect x="1526.6" y="977.5" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="1536.4" y="992.5" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">N</text>
+<rect x="2005.1" y="603.2" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="2014.9" y="618.2" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">1</text>
+<rect x="1556.0" y="1062.2" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="1565.8" y="1077.2" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">N</text>
+<rect x="1884.7" y="1049.2" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="1894.5" y="1064.2" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">1</text>
+<rect x="700.2" y="1413.0" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="710.0" y="1428.0" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">N</text>
+<rect x="700.2" y="1173.0" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="710.0" y="1188.0" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">1</text>
+<rect x="1380.2" y="1137.0" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="1390.0" y="1152.0" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">N</text>
+<rect x="1380.2" y="1413.0" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="1390.0" y="1428.0" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">1</text>
+<rect x="356.0" y="1477.3" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="365.8" y="1492.3" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">N</text>
+<rect x="524.4" y="1477.0" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="534.2" y="1492.0" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">1</text>
+<rect x="876.0" y="1477.0" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="885.8" y="1492.0" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">N</text>
+<rect x="1204.4" y="1472.7" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="1214.2" y="1487.7" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">M</text>
+<rect x="700.2" y="1541.0" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="710.0" y="1556.0" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">N</text>
+<rect x="700.2" y="1733.0" width="19.6" height="20" rx="4" fill="#ffffff" stroke="#8c97a6"/>
+<text x="710.0" y="1748.0" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1f4f99">1</text>
+<text x="1920" y="1654" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#5b6676">Sin relaciones a propósito: el registro de un borrado</text>
+<text x="1920" y="1672" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#5b6676">sobrevive a la fila borrada. La llenan los triggers.</text>
+<text x="40" y="1166" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#5b6676">Entidades débiles: se identifican por su dueño</text>
+<text x="40" y="1184" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#5b6676">(la voz, por su pokémon; la imagen, por su forma).</text>
+</svg>
